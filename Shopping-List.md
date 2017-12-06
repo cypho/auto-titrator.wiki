@@ -51,10 +51,10 @@ I used a longer piece of Mini-Channel and cut it down 1.54" when I found the pie
 
 I used the 2600 RPM motor not knowing what speed would be best.  I am driving it at the lowest possible speed, so a slower motor may be better. If I ever verify that a lower speed motor works I will update this recommendation.
 
-Amazon
+## Amazon
 * [Tygon B-44-3 PVC Beverage Tubing, 1/16" ID](http://a.co/5sWVvkt)
 
-Ebay
+## Ebay
 * 10x 1/4"x1/8" N52 Neodymium Disc Magnets
 * BIPEE 7pcs Octagon PTFE Magnetic Stirrer Mixer Stir Bars White Color
 * Generic DC Barrel Jack 5.5x2.1mm 12V Panel Mount for Wall Supplies
