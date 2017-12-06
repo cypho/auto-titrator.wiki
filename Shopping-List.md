@@ -67,12 +67,13 @@ I used the 2600 RPM motor not knowing what speed would be best.  I am driving it
 Using 0.1N HCl instead of 0.01N HCl reduces the cost of reagents dramatically (they cost the same but 0.1N but will last 10x longer) But it also reduces the precision 10x. I am using 0.01N, but it may be worth giving 0.1N HCl a try to see if the precision is adequate as that would let you run the test 10x as often for the same cost.
 
 ### Chemicals for Calcium Test
-[Hydroxynaphthol Blue](http://a.co/2wRkIEj)
-[Sodium Hydroxide](http://a.co/dr070cz)
-[Edta](http://a.co/8VzFl0I)
+* [Hydroxynaphthol Blue](http://a.co/2wRkIEj)
+* [Sodium Hydroxide](http://a.co/dr070cz)
+* [Edta](http://a.co/8VzFl0I)
 
 ### Chemicals for Magnesium Test
-[Calmagite](http://a.co/4VKtQUE)
+* [Calmagite](http://a.co/4VKtQUE)
+
 You can do Calcium and not Magnesium, but you need all of the Calcium supplies for the Magnesium test.
 
 NOTE- The chemicals above are what I plan to use for Ca and Mg, but I have not actually confirmed the Ca and Mg tests work.
