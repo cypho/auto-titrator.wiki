@@ -55,6 +55,7 @@ I used the 2600 RPM motor not knowing what speed would be best.  I am driving it
 * [Tygon B-44-3 PVC Beverage Tubing, 1/16" ID](http://a.co/5sWVvkt)
 * [Mean Well LPV-100-12 100W Power Supply](http://a.co/iLGbYbj)
 * [Ailavi DC-DC 12V/24V To 5V 3A USB](http://a.co/11DmQSv)
+* [1/4" black plexiglass](http://a.co/bnltJGm)
 
 
 ## Ebay
