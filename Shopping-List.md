@@ -19,7 +19,7 @@ None of Sparky's stuff is ever listed as "in stock".  Go ahead and order it and 
 ## Bulk Reef Supply
 * [Pinpoint pH Probe](https://www.bulkreefsupply.com/pinpoint-ph-replacement-probe.html)
 
-This is probably not the best probe, but I know this one works. The pinpoint probe has been in service for over a year and is still working very well. However if a faster reacting probe can be found, that would be a very nice improvement.
+This is probably not the best probe, but I know this one works. My pinpoint probe has been in service for over a year and is still working very well. However if a faster reacting probe can be found, that would be a very nice improvement.
 
 ## Adafruit
 * [RGB Color Sensor](https://www.adafruit.com/product/1334)
