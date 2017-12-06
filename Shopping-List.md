@@ -61,7 +61,7 @@ I used the 2600 RPM motor not knowing what speed would be best.  I am driving it
 * [10ul pipet tips](http://a.co/0TlXGXM)
 
 ### Chemicals for Alkalinity Test
-*[0.01N Hydrochloric Acid](http://a.co/cxiRY7o)
+* [0.01N Hydrochloric Acid](http://a.co/cxiRY7o)
 * alternatively [0.1N Hydrochloric Acid](http://a.co/eXGekJM)
 
 Using 0.1N HCl instead of 0.01N HCl reduces the cost of reagents dramatically (they cost the same but 0.1N but will last 10x longer) But it also reduces the precision 10x. I am using 0.01N, but it may be worth giving 0.1N HCl a try to see if the precision is adequate as that would let you run the test 10x as often for the same cost.
