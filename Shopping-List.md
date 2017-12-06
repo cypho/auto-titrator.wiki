@@ -76,6 +76,8 @@ Using 0.1N HCl instead of 0.01N HCl reduces the cost of reagents dramatically (t
 
 You can do Calcium and not Magnesium, but you need all of the Calcium supplies for the Magnesium test.
 
+I have not yet done the math to determine if 0.01M is an appropriate concentration for the EDTA.
+
 NOTE- The chemicals above are what I plan to use for Ca and Mg, but I have not actually confirmed the Ca and Mg tests work.
 
 ## Ebay
