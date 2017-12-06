@@ -53,6 +53,9 @@ I used the 2600 RPM motor not knowing what speed would be best.  I am driving it
 
 ## Amazon
 * [Tygon B-44-3 PVC Beverage Tubing, 1/16" ID](http://a.co/5sWVvkt)
+* [Mean Well LPV-100-12 100W Power Supply](http://a.co/iLGbYbj)
+* [Ailavi DC-DC 12V/24V To 5V 3A USB](http://a.co/11DmQSv)
+
 
 ## Ebay
 * 10x 1/4"x1/8" N52 Neodymium Disc Magnets
