@@ -14,7 +14,9 @@ NOTE - I have not finished building the Calcium and Magnesium tests so I am not 
 * [MinipH pH interface](https://www.sparkyswidgets.com/product/miniph/)
 * [I2C Isolation breakout](https://www.sparkyswidgets.com/product/i2c-isolation-breakout/)
 
-None of Sparky's stuff is ever listed as "in stock".  Go ahead and order it and be prepared to wait a long time for sparky to assemble the parts.  The isolation board may not be required since the sample is isolated in a glass vial, but I suggest using it anyway to ensure accurate pH readings. The isolation board definately is required for in-tank/sump measurements. 
+None of Sparky's stuff is ever listed as "in stock".  Go ahead and order it and be prepared to wait a long time for sparky to assemble the parts.  The isolation board may not be required since the sample is isolated in a glass vial, but I suggest using it anyway to ensure accurate pH readings. The isolation board definately is required for in-tank/sump measurements.  
+
+Although there are other pH boards that you could order without the wait, I think these are worth the wait.  His conductivity/salinity boards are very nice as well!
 
 ## Bulk Reef Supply
 * [Pinpoint pH Probe](https://www.bulkreefsupply.com/pinpoint-ph-replacement-probe.html)
@@ -27,7 +29,7 @@ This is probably not the best probe, but I know this one works. My pinpoint prob
 
 Each Trinket will command 2 peristaltic pumps.
 
-Color sensor is only used for the Calcium and Magnesium tests.  If you only plan to do Alkalinity, you can leave this out.  
+Color sensor is only used for the Calcium and Magnesium tests.  If you only plan to do Alkalinity, you can leave this out.  I have not actually tried the Ca or Mg tests yet, so I am not yet positive this part will do what we need it to. 
 
 ## Sparkfun
 * [SparkFun Motor Driver - Dual TB6612FNG (1A)](https://www.sparkfun.com/products/14451)
