@@ -25,7 +25,7 @@ This is probably not the best probe, but I know this one works. My pinpoint prob
 
 ## Adafruit
 * [RGB Color Sensor](https://www.adafruit.com/product/1334)
-* 2-6 [Adafruit Pro Trinket - 3V 12MHz](https://www.adafruit.com/product/2010)
+* 2x-6x [Adafruit Pro Trinket - 3V 12MHz](https://www.adafruit.com/product/2010)
 
 Each Trinket will command 2 peristaltic pumps.
 
