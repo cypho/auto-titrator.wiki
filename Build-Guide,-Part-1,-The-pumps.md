@@ -6,6 +6,27 @@ The pumps can draw a lot of power so use heavy wiring for the 12V/GND.  Everythi
 
 The SCL, SDA, and GND lines also need to connect to the Raspberry Pi. You could connect them directly, but I wanted to house the Pi in a separate enclosure so I connected those 3 lines to a [RJ45 Keystone](http://a.co/aqkv6QH). 
 
+### Pump/Driver(A) - > Trinket
+Driver ST -> Trinket D9  
+Driver DR -> Trinket D10  
+Driver M1 -> Trinket D11  
+Driver M2 -> Trinket D12  
+Driver M3 -> Trinket A1  
+Driver EN -> Trinket A2  
+
+### Pump/Driver(B) - > Trinket
+Driver ST -> Trinket D3  
+Driver DR -> Trinket A0  
+Driver M1 -> Trinket D5  
+Driver M2 -> Trinket D4  
+Driver M3 -> Trinket D6  
+Driver EN -> Trinket D8  
+
+### Trinket -> Raspberry Pi
+Trinket A4 -> Raspberry Pi I2C SDA  
+Trinket A5 -> Raspberry Pi I2C SCL  
+
+## Schematic
 Here is a schematic showing  2 sets of pumps (4 pumps).  It is easy to see how additional sets could be added.   
 
 [![Pump Schematic](https://github.com/cypho/auto-titrator/blob/master/Pictures/Fritzing/DosingPumps.png)](https://github.com/cypho/auto-titrator/blob/master/Pictures/Fritzing/DosingPumps.png)
