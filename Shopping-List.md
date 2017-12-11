@@ -59,6 +59,7 @@ I used the 2600 RPM motor not knowing what speed would be best.  I am driving it
 * [Ailavi DC-DC 12V/24V To 5V 3A USB](http://a.co/11DmQSv)
 * [1/4" black plexiglass](http://a.co/bnltJGm)
 * [10ul pipet tips](http://a.co/0TlXGXM)
+* 2 [RJ45 Keystones](http://a.co/aqkv6QH)
 
 ### Chemicals for Alkalinity Test
 * [0.01N Hydrochloric Acid](http://a.co/cxiRY7o)
