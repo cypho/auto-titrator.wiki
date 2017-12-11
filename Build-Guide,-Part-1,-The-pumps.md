@@ -1,16 +1,16 @@
-Each [KCS-Plus SM8B04 Pump](https://www.aliexpress.com/store/product/Kamoer-chemical-peristaltic-pump-with-stepper-motor/500411_32715399829.html) is connected to one of [Sparkfun's Big Easy Driver](https://www.sparkfun.com/products/12859).  Two of the drivers are connected to one of [Adafruit' 3V Pro Trinket Arduino Boards](https://www.adafruit.com/product/2010).
+Each [KCS-Plus SM8B04 Pump](https://www.aliexpress.com/store/product/Kamoer-chemical-peristaltic-pump-with-stepper-motor/500411_32715399829.html) is connected to a [Sparkfun Big Easy Driver](https://www.sparkfun.com/products/12859).  Two of the drivers are connected to one of [Adafruit' 3V Pro Trinket Arduino Boards](https://www.adafruit.com/product/2010).
 
 This comprises one set of pumps.  You can add as many sets as you want (up to 100 sets/200 pumps) by connecting the SCL, SDA, GND, and 12V wires in parallel.
 
-The pumps can draw a lot of power so use heavy wiring for the 12V/GND.  Everything else can be thin wire.  I used solid 18 Gauge wire for 12V/GND  and CAT6 Ethernet cable wire for everything else. I soldered all connections aside from final connection to the pumps. The pumps come with connectors that fit nicely on standard header pins.
+The pumps can draw a lot of power so use heavy wiring for the 12V/GND.  Everything else can be thin wire.  I used solid 18 Gauge wire for 12V/GND and CAT6 Ethernet cable wire for everything else. I soldered all connections aside from final connection to the pumps. The pumps come with connectors that fit nicely on standard header pins.
 
-The SCL, SDA, and GND lines also need to connect to the Raspberry Pi. You could connect them directly, but I wanted to house the Pi in a separate enclosure so I connected those 3 lines to a  [RJ45 Keystone](http://a.co/aqkv6QH). 
+The SCL, SDA, and GND lines also need to connect to the Raspberry Pi. You could connect them directly, but I wanted to house the Pi in a separate enclosure so I connected those 3 lines to a [RJ45 Keystone](http://a.co/aqkv6QH). 
 
 Here is a schematic showing  2 sets of pumps (4 pumps).  It is easy to see how additional sets could be added.   
 
-
 [![Pump Schematic](https://github.com/cypho/auto-titrator/blob/master/Pictures/Fritzing/DosingPumps.png)](https://github.com/cypho/auto-titrator/blob/master/Pictures/Fritzing/DosingPumps.png)
 
+I mounted the pumps on a box made out of 1/4" black plexiglass. To dampen vibrations from the pumps, I drilled the mounting holes a bit larger than needed and placed rubber grommets into holes.  Then I ran the mounting screws through the grommets. 
 
 [![Pump Photo](https://github.com/cypho/auto-titrator/blob/master/Pictures/Photos/IMG_20171209_231650.jpg)](https://github.com/cypho/auto-titrator/blob/master/Pictures/Photos/IMG_20171209_231650.jpg)
 [![Pump Wiring](https://github.com/cypho/auto-titrator/blob/master/Pictures/Photos/IMG_20171209_233212.jpg)](https://github.com/cypho/auto-titrator/blob/master/Pictures/Photos/IMG_20171209_233212.jpg)
