@@ -10,7 +10,7 @@ Here is a schematic showing  2 sets of pumps (4 pumps).  It is easy to see how a
 
 [![Pump Schematic](https://github.com/cypho/auto-titrator/blob/master/Pictures/Fritzing/DosingPumps.png)](https://github.com/cypho/auto-titrator/blob/master/Pictures/Fritzing/DosingPumps.png)
 
-I mounted the pumps on a box made out of 1/4" black plexiglass. To dampen vibrations from the pumps, I drilled the mounting holes a bit larger than needed and placed rubber grommets into holes.  Then I ran the mounting screws through the grommets. 
+I mounted the pumps on a box made out of 1/4" black plexiglass. To dampen vibrations from the pumps, I drilled the mounting holes a bit larger than needed and placed rubber grommets into holes.  Then I ran the mounting screws through the grommets.  I used the same grommets on the holes for the tubing because I thought it looked nice.
 
 [![Pump Photo](https://github.com/cypho/auto-titrator/blob/master/Pictures/Photos/IMG_20171209_231650.jpg)](https://github.com/cypho/auto-titrator/blob/master/Pictures/Photos/IMG_20171209_231650.jpg)
 [![Pump Wiring](https://github.com/cypho/auto-titrator/blob/master/Pictures/Photos/IMG_20171209_233212.jpg)](https://github.com/cypho/auto-titrator/blob/master/Pictures/Photos/IMG_20171209_233212.jpg)
