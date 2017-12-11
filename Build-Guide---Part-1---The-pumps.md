@@ -8,5 +8,5 @@ The SCL, SDA, and GND lines also need to connect to the Raspberry Pi. You could 
 
 Here is a schematic showing  2 sets of pumps (4 pumps).  It is easy to see how additional sets could be added.   
 
-[Link to image](https://github.com/cypho/auto-titrator/blob/master/Fritzing/DosingPumps.png)
-[[https://github.com/cypho/auto-titrator/blob/master/Fritzing/DosingPumps.png]]
+
+[![Pump Schematic](https://github.com/cypho/auto-titrator/blob/master/Fritzing/DosingPumps.png)](https://github.com/cypho/auto-titrator/blob/master/Fritzing/DosingPumps.png)
