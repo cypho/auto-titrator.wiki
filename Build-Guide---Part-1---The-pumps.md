@@ -1,0 +1,12 @@
+Each [KCS-Plus SM8B04 Pump](https://www.aliexpress.com/store/product/Kamoer-chemical-peristaltic-pump-with-stepper-motor/500411_32715399829.html) is connected to one of [Sparkfun's Big Easy Driver](https://www.sparkfun.com/products/12859)stepper motor driver.  Two of the drivers are connected to one of [Adafruit' 3V Pro Trinket Arduino Boards](https://www.adafruit.com/product/2010).
+
+This comprises one set of pumps.  You can add as many sets as you want (up to 100 sets/200 pumps) by connecting the SCL, SDA, GND, and 12V wires in parallel.
+
+The pumps can draw a lot of power so use heavy wiring for the 12V/GND.  Everything else can be thin wire.  I used solid 18 Gauge wire for 12V/GND  and CAT6 Ethernet cable wire for everything else. I soldered all connections aside from the pumps.
+
+The SCL, SDA, and GND lines also need to connect to the Raspberry Pi. You could connect them directly, but I wanted to house the Pi in a separate enclosure so I connected those 3 lines to a  [RJ45 Keystone](http://a.co/aqkv6QH). 
+
+Here is a schematic showing  2 sets of pumps (4 pumps).  It is easy to see how additional sets could be added.   
+
+[Link to image](https://github.com/cypho/auto-titrator/blob/master/Fritzing/DosingPumps.png)
+[[https://github.com/cypho/auto-titrator/blob/master/Fritzing/DosingPumps.png]]
