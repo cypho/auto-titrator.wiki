@@ -1,4 +1,4 @@
-Each [KCS-Plus SM8B04 Pump](https://www.aliexpress.com/store/product/Kamoer-chemical-peristaltic-pump-with-stepper-motor/500411_32715399829.html) is connected to a [Sparkfun Big Easy Driver](https://www.sparkfun.com/products/12859).  Two of the drivers are connected to one of [Adafruit' 3V Pro Trinket Arduino Boards](https://www.adafruit.com/product/2010).
+Each [KCS-Plus SM8B04 Pump](https://www.aliexpress.com/store/product/Kamoer-chemical-peristaltic-pump-with-stepper-motor/500411_32715399829.html) is connected to a [Sparkfun Big Easy Driver](https://www.sparkfun.com/products/12859).  Two of the drivers are connected to one of [Adafruit 3V Pro Trinket Arduino Boards](https://www.adafruit.com/product/2010).
 
 This comprises one set of pumps.  You can add as many sets as you want (up to 100 sets/200 pumps) by connecting the SCL, SDA, GND, and 12V wires in parallel.
 
