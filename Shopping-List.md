@@ -56,7 +56,7 @@ I used the 2600 RPM motor not knowing what speed would be best. It does work, bu
 * [Mean Well LPV-100-12 100W Power Supply](http://a.co/iLGbYbj)
 * [Ailavi DC-DC 12V/24V To 5V 3A USB](http://a.co/11DmQSv)
 * [1/4" black plexiglass](http://a.co/bnltJGm)
-* [10ul pipet tips](http://a.co/0TlXGXM)
+* [10ul pipette tips](http://a.co/0TlXGXM)
 * 2 [RJ45 Keystones](http://a.co/aqkv6QH)
 
 ### Chemicals for Alkalinity Test
