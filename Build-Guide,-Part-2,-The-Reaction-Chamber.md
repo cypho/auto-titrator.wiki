@@ -79,7 +79,9 @@ However if a faster reacting probe can be found, that would be a very nice impro
 
 ## Wiring Diagram
 
-[![Reaction Chamber Wiring Diagram](https://github.com/cypho/auto-titrator/blob/master/Pictures/Fritzing/ReactionChamber.png](https://raw.githubusercontent.com/cypho/auto-titrator/master/Pictures/Fritzing/ReactionChamber.png)
+
+[![Reaction Chamber Wiring Diagram](https://github.com/cypho/auto-titrator/blob/master/Pictures/Fritzing/ReactionChamber.png)](https://raw.githubusercontent.com/cypho/auto-titrator/master/Pictures/Fritzing/ReactionChamber.png)
+
 
 ## More photos
 
