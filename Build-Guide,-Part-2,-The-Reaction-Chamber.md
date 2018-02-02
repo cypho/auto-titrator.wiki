@@ -61,8 +61,31 @@ I used the 2600 RPM motor not knowing what speed would be best. It does work, bu
 [[https://github.com/cypho/auto-titrator/blob/master/Pictures/Photos/IMG_20171213_201304.jpg|Magnetic Stirrer|width=500px]]
 
 
-## pH probe & color sensor
+## pH probe & ciricity
 
+* [Pinpoint pH Probe](https://www.bulkreefsupply.com/pinpoint-ph-replacement-probe.html)
 * [MinipH pH interface](https://www.sparkyswidgets.com/product/miniph/)
 * [I2C Isolation breakout](https://www.sparkyswidgets.com/product/i2c-isolation-breakout/)
 * [RGB Color Sensor](https://www.adafruit.com/product/1334)
+
+The pH interface is pretty straightforward.  The BNC connector on the probe connects to the pH interface, which connects to the i2c isolator, which connects to the pi. 
+
+Initially I was not sure if the i2c Isolation part was actually required since there are no other wires in the vial, so I tried it without the i2c Isolation part.  It is - I was not able to get valid measurements without the isolation chip.
+
+The Pinpoint probe is probably not the best probe, but I know that one works. My pinpoint probe has been in service for over a year and is still working very well. 
+
+However if a faster reacting probe can be found, that would be a very nice improvement. With that goal, I also tried a [glass liquid filled probe](http://a.co/7gUSYGx) which turned out to not be appropriate for this project. The probe only lasted 2 days before it ran out of liquid. It is refillable but I didn't have any refill solution on hand since I did not expect it to run out quite so fast.  I don't know if all liquid probes need to be refilled that often or if I just choose the wrong probe. It did not last long enough to find out if it was going to improve performance. But even if it would improve performance, unless I add another pump to automatically refill the probe a few times every day, that probe is not going to work out.  
+
+
+## Wiring Diagram
+
+[![Reaction Chamber Wiring Diagram](https://github.com/cypho/auto-titrator/blob/master/Pictures/Fritzing/ReactionChamber.png](https://raw.githubusercontent.com/cypho/auto-titrator/master/Pictures/Fritzing/ReactionChamber.png)
+
+## More photos
+
+
+[[https://github.com/cypho/auto-titrator/blob/master/Pictures/Photos/IMG_20171209_234041.jpg|width=400px]]
+[[https://github.com/cypho/auto-titrator/blob/master/Pictures/Photos/IMG_20171209_235245.jpg|width=400px]]
+[[https://github.com/cypho/auto-titrator/blob/master/Pictures/Photos/IMG_20171209_235304.jpg|width=400px]]
+[[https://github.com/cypho/auto-titrator/blob/master/Pictures/Photos/IMG_20171209_234450.jpg|width=400px]]
+[[https://github.com/cypho/auto-titrator/blob/master/Pictures/Photos/IMG_20171209_234525.jpg|width=400px]]
