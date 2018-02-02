@@ -26,10 +26,10 @@ Driver EN -> Trinket D8
 Trinket A4 -> Raspberry Pi I2C SDA  
 Trinket A5 -> Raspberry Pi I2C SCL  
 
-## Schematic
-Here is a schematic showing  2 sets of pumps (4 pumps).  It is easy to see how additional sets could be added.   
+## Wiring Diagram
+Here is a wiring diagram showing  2 sets of pumps (4 pumps).  It is easy to see how additional sets could be added.   
 
-[![Pump Schematic](https://github.com/cypho/auto-titrator/blob/master/Pictures/Fritzing/DosingPumps.png)](https://raw.githubusercontent.com/cypho/auto-titrator/master/Pictures/Fritzing/DosingPumps.png)
+[![Pump Wiring Diagram](https://github.com/cypho/auto-titrator/blob/master/Pictures/Fritzing/DosingPumps.png)](https://raw.githubusercontent.com/cypho/auto-titrator/master/Pictures/Fritzing/DosingPumps.png)
 
 ## Mounting
 
