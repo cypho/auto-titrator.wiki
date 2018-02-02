@@ -14,9 +14,7 @@ NOTE - I have not finished building the Calcium and Magnesium tests so I am not 
 * [MinipH pH interface](https://www.sparkyswidgets.com/product/miniph/)
 * [I2C Isolation breakout](https://www.sparkyswidgets.com/product/i2c-isolation-breakout/)
 
-None of Sparky's stuff is ever listed as "in stock".  Go ahead and order it and be prepared to wait a long time for sparky to assemble the parts.  The isolation board may not be required since the sample is isolated in a glass vial, but I suggest using it anyway to ensure accurate pH readings. The isolation board definately is required for in-tank/sump measurements.  
-
-Although there are other pH boards that you could order without the wait, I think these are worth the wait.  His conductivity/salinity boards are very nice as well!
+None of Sparky's stuff is ever listed as "in stock".  Go ahead and order it and be prepared to wait a long time for sparky to assemble the parts. Although there are other pH boards that you could order without the wait, I think these are worth the wait.
 
 ## Bulk Reef Supply
 * [Pinpoint pH Probe](https://www.bulkreefsupply.com/pinpoint-ph-replacement-probe.html)
@@ -38,9 +36,9 @@ Color sensor is only used for the Calcium and Magnesium tests.  If you only plan
 * 4x-12x [Small Heatsink](https://www.sparkfun.com/products/11510)
 * [Theragrip Thermal Tape](https://www.sparkfun.com/products/9771)
 
-You need one Big Easy Driver(and one heatsink) per peristaltic pump.
+You need one Big Easy Driver and one heatsink per peristaltic pump.
 
-Raspberry Pi Zero is plenty powerful, but if I were to do it over I might go with the full sized Pi because it has an ethernet jack.  Wifi works but can be tricky to setup and is less reliable than a wired connection.
+Raspberry Pi Zero is plenty powerful, but if I were to do it over I might go with the full sized Pi because it has an ethernet jack.  Wifi works but was more difficult may be less reliable than a wired connection.
 
 ## ServoCity
 * [2600 RPM Micro Gear Motor](https://www.servocity.com/2600-rpm-micro-gear-motor)
@@ -51,7 +49,7 @@ Raspberry Pi Zero is plenty powerful, but if I were to do it over I might go wit
 
 I used a longer piece of Mini-Channel and cut it down 1.54" when I found the piece I ordered to be too long. The 1.54" should be perfect as is.
 
-I used the 2600 RPM motor not knowing what speed would be best.  I am driving it at the lowest possible speed, so a slower motor may be better. If I ever verify that a lower speed motor works I will update this recommendation.
+I used the 2600 RPM motor not knowing what speed would be best. It does work, but a different motor might work be better. I am driving it at the lowest speed I can without the motor stalling, so a slower motor may be better. The stirrer is the noisiest component in my build; a different motor might be quieter.
 
 ## Amazon
 * [Tygon B-44-3 PVC Beverage Tubing, 1/16" ID](http://a.co/5sWVvkt)
@@ -63,23 +61,29 @@ I used the 2600 RPM motor not knowing what speed would be best.  I am driving it
 
 ### Chemicals for Alkalinity Test
 * [0.01N Hydrochloric Acid](http://a.co/cxiRY7o)
-* alternatively [0.1N Hydrochloric Acid](http://a.co/eXGekJM)
+* OR [0.1N Hydrochloric Acid](http://a.co/eXGekJM)
 
-Using 0.1N HCl instead of 0.01N HCl reduces the cost of reagents dramatically (they cost the same but 0.1N but will last 10x longer) But it also reduces the precision 10x. I am using 0.01N, but it may be worth giving 0.1N HCl a try to see if the precision is adequate as that would let you run the test 10x as often for the same cost.
+Using 0.1N HCl instead of 0.01N HCl reduces the cost of reagents dramatically (they cost the same but you get 10x as many tests out of a bottle of 0.1N) but it also magnifies the impact of any errors delivering the acid by 10x. 
+
+I have used both acid strengths and both produced acceptable results. I have not decided yet which I will use long term.
 
 ### Chemicals for Calcium Test
 * [Hydroxynaphthol Blue](http://a.co/2wRkIEj)
-* [Sodium Hydroxide](http://a.co/dr070cz)
-* [Edta](http://a.co/8VzFl0I)
+* [Sodium Hydroxide](http://a.co/2ZKNN5C)
+* [EDTA](http://a.co/8VzFl0I)
+
+Unlike the HCl and EDTA, you don't need to know the strength of the NaOH solution with any precision, so you could mix your own NaOH solution from solid NaOH pellets.
+
+I am not sure if 0.01M is an appropriate concentration for the EDTA, but that seems to be the most common strength so that is what I am going to start with.
+
 
 ### Chemicals for Magnesium Test
+* All of the chemicals in the Calcium Test section.
 * [Calmagite](http://a.co/4VKtQUE)
 
-You can do Calcium and not Magnesium, but you need all of the Calcium supplies for the Magnesium test.
+You can do Ca test without doing Mg, but you need all of the supplies for the Ca test to do the Mg test.  This is because the Mg titration is actually measuring Ca + Mg. To determine the Mg you have to also do the Ca titration so you can subtract the result from the Mg+Ca titration.
 
-I have not yet done the math to determine if 0.01M is an appropriate concentration for the EDTA.
-
-NOTE- The chemicals above are what I plan to use for Ca and Mg, but I have not actually confirmed the Ca and Mg tests work.
+NOTE: The chemicals above are what I plan to use for Ca and Mg, but I have not actually confirmed the Ca and Mg tests work.
 
 ## Ebay
 * 10x 1/4"x1/8" N52 Neodymium Disc Magnets
