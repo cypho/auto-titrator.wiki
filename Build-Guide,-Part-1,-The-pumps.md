@@ -4,7 +4,7 @@ This comprises one set of pumps.  You can add as many sets as you want (up to 10
 
 The pumps can draw a lot of power so use heavy wiring for the 12V/GND.  Everything else can be thin wire.  I used solid 18 Gauge wire for 12V/GND and CAT6 Ethernet cable wire for everything else. I soldered all connections aside from final connection to the pumps. The pumps come with connectors that fit nicely on standard header pins.
 
-The SCL, SDA, and GND lines also need to connect to the Raspberry Pi. You could connect them directly, but I wanted to house the Pi in a separate enclosure so I connected those 3 lines to a [RJ45 Keystone](http://a.co/aqkv6QH). 
+The SCL, SDA, and GND lines also need to connect to the Raspberry Pi. You could connect them directly, but I wanted to house the Pi in a separate enclosure so I connected those 3 lines to a [RJ45 Keystone](http://a.co/aqkv6QH) and then use ethernet cable to connect the the pump enclosure to the reaction chamber enclosure that houses the Raspberry Pi. 
 
 ### Pump/Driver(A) - > Trinket
 Driver ST -> Trinket D9  
