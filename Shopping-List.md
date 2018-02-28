@@ -69,10 +69,10 @@ I have used both acid strengths and both produced acceptable results. I have not
 
 ### Chemicals for Calcium Test
 * [Hydroxynaphthol Blue](http://a.co/2wRkIEj)
-* [Sodium Hydroxide](http://a.co/2ZKNN5C)
+* [Sodium Hydroxide](http://a.co/8bNoW0N)
 * [EDTA](http://a.co/8VzFl0I)
 
-Unlike the HCl and EDTA, you don't need to know the strength of the NaOH solution with any precision, so you could mix your own NaOH solution from solid NaOH pellets.
+I originally tried a 0.1M NaOH solution.  That was not strong enough.  1M is needed. Unlike the HCl and EDTA, you don't need to know the strength of the NaOH solution with any precision, so you can mix your own NaOH solution from solid NaOH pellets.  
 
 I am not sure if 0.01M is an appropriate concentration for the EDTA, but that seems to be the most common strength so that is what I am going to start with.
 
